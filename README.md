@@ -8,7 +8,7 @@
 > A two-page interactive Power BI report for a fictional European distributor, built for the **4U Reports Challenge, December 2026**.
 
 <!-- Replace the path below with your own screenshot, e.g. images/dashboard_overview.png -->
-[![Dashboard overview](images/dashboard_overview.png)](images/dashboard_overview.png)
+![Dashboard overview](hero.jpeg)
 
 ---
 
