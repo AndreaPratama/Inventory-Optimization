@@ -10,7 +10,7 @@
 
 ## 1. Introduction
 
-This project is an end-to-end inventory analytics solution: raw daily operational data is cleaned in Power Query, shaped into a star schema, and turned into a replenishment engine and KPI library written in DAX. The report helps inventory and procurement stakeholders balance **product availability** against **cash tied up in stock**.
+In 2025, a European distributor ran one of the leanest warehouse networks you could ask for: stock turned 32 times a year, and inventory sat on the shelf for only 11 days. On paper, that looked like efficiency. In practice, it meant that 12% of customer demand (121,562 units) went unfilled. Electronics was hit hardest, with only 78% of demand met, and Vistula Hub fulfilled just 79%. Meanwhile, €696K was tied up in stock and another €844K was already committed to open purchase orders, with some of that cash sitting in products that were discontinued and could never be reordered. Suppliers made things harder. Half of Meridian Imports' deliveries arrived late or short. The business needed to know one thing: which products to reorder first, and where its cash was actually stuck.
 
 The dataset covers **2025** for a fictional distributor: **48 products, 6 warehouses, 8 suppliers** and about **99K daily product-warehouse records**.
 
