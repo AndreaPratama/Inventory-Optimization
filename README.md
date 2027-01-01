@@ -1,5 +1,9 @@
 # Inventory Optimization Dashboard (Power BI)
 
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures-0078D4)
+![ZoomCharts](https://img.shields.io/badge/ZoomCharts-Drill%20Down%20Visuals-6C5CE7)
+
 > **Which products should we reorder first, and where is cash tied up in stock?**
 > A two-page interactive Power BI report for a fictional European distributor, built for the **4U Reports Challenge, December 2026**.
 
@@ -192,7 +196,7 @@ The report uses **ZoomCharts** visuals plus a custom **HTML** visual. It is dark
 ### Page 1: Inventory Performance & Working Capital
 
 <!-- images/page1.png -->
-[![Page 1](images/page1.png)](images/page1.png)
+![Page 1](dasboard_1.png)
 
 **Visuals and purpose**
 - **KPI cards:** inventory value, DIO, annualised turnover, fulfillment rate and lost sales, each with a prior-period comparison.
@@ -212,7 +216,7 @@ The report uses **ZoomCharts** visuals plus a custom **HTML** visual. It is dark
 ### Page 2: Replenishment Priorities & Supplier Performance
 
 <!-- images/page2.png -->
-[![Page 2](images/page2.png)](images/page2.png)
+![Page 2](dashboard_2.png)
 
 **Visuals and purpose**
 - **KPI cards:** products requiring reorder (with order-now split), critical stock-out risk, recommended order value, actual lead time and supplier OTIF.
